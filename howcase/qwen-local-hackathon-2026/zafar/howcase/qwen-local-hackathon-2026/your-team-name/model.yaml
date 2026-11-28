@@ -1,1 +1,28 @@
-
+project_name: 'Physics Problem Parser'
+slug: 'physics-problem-parser'
+event: 'qwen-local-hackathon-2026'
+members:
+- name: 'Zafar ul Islam'
+  github: 'https://github.com/Z-the-original'
+one_liner: 'A small local Qwen3 model that turns physics word problems into structured JSON: topic, given values and the quantity to find.'
+base_model: 'Qwen3-1.7B'
+training_tool: 'unsloth'
+training_platform: 'colab'
+method: 'qlora'
+dataset:
+  description: 'Physics word problems and JSON labels generated with an AI chat tool under one fixed rules prompt, then filtered by a script. 40 train, 10 validation, 10 held-out.'
+  size: 60
+  link: ''
+model_link: 'https://huggingface.co/zafar-original/qwen3-1.7b-physics-parser/'
+quantization: 'Q4_K_M'
+runtime: 'FILL_IN: Ollama and version, e.g. Ollama 0.x.x'
+hardware_tested: ' laptop CPU 17-1355U, RAM: 16 gb, OS: windows 11, GPU none. Training on a free Colab T4.'
+demo_video: ''
+repo_link: ''
+before_after:
+  prompt: |
+    A model rocket launched from rest accelerates upward at 18 m/s^2 for 0.75 s. What velocity does it attain?
+  base_output: |
+    FILL_IN: base model output for this prompt, copied unchanged from comparison.md
+  finetuned_output: |
+    {"topic": "kinematics", "given": {"v0": "0 m/s", "a": "18 m/s^2", "t": "0.75 s"}, "find": "v"}
