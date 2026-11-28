@@ -17,8 +17,8 @@ model_link: 'https://huggingface.co/zafar-original/qwen3-1.7b-physics-parser/'
 quantization: 'Q4_K_M'
 runtime: 'FILL_IN: Ollama and version, e.g. Ollama 0.x.x'
 hardware_tested: ' laptop CPU 17-1355U, RAM: 16 gb, OS: windows 11, GPU none. Training on a free Colab T4.'
-demo_video: ''
-repo_link: ''
+demo_video: 'https://lnkd.in/p/dtdSSRF7'
+repo_link: 'https://huggingface.co/zafar-original/qwen3-1.7b-physics-parser'
 before_after:
   prompt: |
     A model rocket launched from rest accelerates upward at 18 m/s^2 for 0.75 s. What velocity does it attain?
